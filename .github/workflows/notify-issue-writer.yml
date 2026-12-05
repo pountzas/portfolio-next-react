@@ -167,5 +167,6 @@ jobs:
             -X POST \
             -H "Content-Type: application/json" \
             -H "X-Hub-Signature-256: sha256=${sig}" \
+            -H "Authorization: Bearer ${ISSUE_WRITER_WEBHOOK_SECRET}" \
             --data-binary @"$body_file" \
             "$WEBHOOK_URL"
